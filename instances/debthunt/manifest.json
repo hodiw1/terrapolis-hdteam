@@ -1,6 +1,6 @@
 {
   "name": "DebtHunt",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft_version": "1.12.2",
   "loader": {
     "type": "forge",
@@ -1868,6 +1868,12 @@
       "sha256": "b0ef34ec816fa91451f8d4b62c016c159ab3559d6f75870790d1215943f009d5",
       "size": 1321137,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/debthunt/pack/mods/CreativeCore_v1.10.71_mc1.12.2.jar"
+    },
+    {
+      "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "size": 222917,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/debthunt/pack/mods/CustomSkinLoader_Universal-15.1.jar"
     },
     {
       "path": "mods/DLC_debt_hunt_v0.4.jar",
