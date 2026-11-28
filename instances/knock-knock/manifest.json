@@ -1,6 +1,6 @@
 {
   "name": "Knock Knock",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft_version": "1.12.2",
   "loader": {
     "type": "forge",
@@ -1178,6 +1178,12 @@
       "sha256": "433f441dc9c0aa75a4168df832900720ddadac1f22cc3bba4e4f25ca789b268b",
       "size": 199045,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/knock-knock/pack/mods/CTM-MC1.12.2-1.0.2.31.jar"
+    },
+    {
+      "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "size": 222917,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/knock-knock/pack/mods/CustomSkinLoader_Universal-15.1.jar"
     },
     {
       "path": "mods/hnt_03.jar",
