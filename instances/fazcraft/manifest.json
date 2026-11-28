@@ -1,6 +1,6 @@
 {
   "name": "Fazcraft: Reborned",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minecraft_version": "1.20.1",
   "loader": {
     "type": "forge",
@@ -266,6 +266,12 @@
       "sha256": "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676",
       "size": 1144767,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/fazcraft/pack/mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar"
+    },
+    {
+      "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "size": 222917,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/fazcraft/pack/mods/CustomSkinLoader_Universal-15.1.jar"
     },
     {
       "path": "mods/Drip Sounds-0.6.3+1.20.1-Forge.jar",
