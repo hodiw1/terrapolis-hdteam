@@ -1,6 +1,6 @@
 {
   "name": "Knock Knock",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft_version": "1.12.2",
   "loader": {
     "type": "forge",
@@ -1197,6 +1197,12 @@
       "sha256": "d40f984c8bfcc67f208ae5156f5ebc127c58dc27f19d29f53fb26a492cc783df",
       "size": 386313,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/knock-knock/pack/mods/hw25_v0.2.jar"
+    },
+    {
+      "path": "mods/lanserverproperties-1.0.jar",
+      "sha256": "15577c28814cda5ce0d6c0e9039a093a6227e2c9ec3716dae9c840ec0a99e263",
+      "size": 7742,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/knock-knock/pack/mods/lanserverproperties-1.0.jar"
     },
     {
       "path": "mods/LittleTiles_v1.5.87_mc1.12.2.jar",
