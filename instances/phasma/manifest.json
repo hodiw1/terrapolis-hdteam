@@ -1,0 +1,536 @@
+{
+  "name": "Phasmaphobia",
+  "version": "1.0.0",
+  "minecraft_version": "1.12.2",
+  "loader": {
+    "type": "forge",
+    "version": "14.23.5.2860"
+  },
+  "java_major": 8,
+  "recommended_ram_mb": 4096,
+  "author": "Nazzy",
+  "files": [
+    {
+      "path": "mods/BetterFoliage-MC1.12-2.2.0.jar",
+      "sha256": "c5af6d490661a641bc8878df869f5166bbe32ec9188ad3469f4558e9ae52a182",
+      "size": 926081,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/BetterFoliage-MC1.12-2.2.0.jar"
+    },
+    {
+      "path": "mods/blockbuster-2.3-dev8-1.12.2.jar",
+      "sha256": "87ee4ad65bbf3259ec78e08dd593e97d5bffc43f34b788800bee82a5bd8900f0",
+      "size": 1449871,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/blockbuster-2.3-dev8-1.12.2.jar"
+    },
+    {
+      "path": "mods/chameleon-1.0.3-dev5.jar",
+      "sha256": "8e5f8a0f96727361c7a38c154fe992c7d660d16c52c6c2304d1fe7fb480e8c14",
+      "size": 87117,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/chameleon-1.0.3-dev5.jar"
+    },
+    {
+      "path": "mods/Chisel-MC1.12.2-1.0.2.45.jar",
+      "sha256": "64c62f20a89939db2c03d47737c7bd371d8bd8c10ae42e2e8c63432ae89db2c7",
+      "size": 4755282,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/Chisel-MC1.12.2-1.0.2.45.jar"
+    },
+    {
+      "path": "mods/ChiselAndBits.jar",
+      "sha256": "b31715e38bc3521ec8d518d1fdb6100290cb80f985e0b41f74edb8506625de2c",
+      "size": 735102,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/ChiselAndBits.jar"
+    },
+    {
+      "path": "mods/CTM-MC1.12.2-1.0.2.31.jar",
+      "sha256": "433f441dc9c0aa75a4168df832900720ddadac1f22cc3bba4e4f25ca789b268b",
+      "size": 199045,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/CTM-MC1.12.2-1.0.2.31.jar"
+    },
+    {
+      "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "size": 222917,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/CustomSkinLoader_Universal-15.1.jar"
+    },
+    {
+      "path": "mods/forge-1.12.2-geckolib-3.0.0-beta.4.jar",
+      "sha256": "880debdbda82ff51473bebd5d6a2fa66ca200e05eaaf73871593585e887ce727",
+      "size": 3679866,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/forge-1.12.2-geckolib-3.0.0-beta.4.jar"
+    },
+    {
+      "path": "mods/Forgelin-1.8.3.jar",
+      "sha256": "582e906349f4084bf5931c9646406f92212f1900e2ca307cd3ed2a26568bb186",
+      "size": 5772310,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/Forgelin-1.8.3.jar"
+    },
+    {
+      "path": "mods/lanserverproperties-1.0.jar",
+      "sha256": "15577c28814cda5ce0d6c0e9039a093a6227e2c9ec3716dae9c840ec0a99e263",
+      "size": 7742,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/lanserverproperties-1.0.jar"
+    },
+    {
+      "path": "mods/mclib-2.3-dev8-1.12.2.jar",
+      "sha256": "c911ea0ad999c04fecfa41f19b60e6b896b83f00e7f5256779c1a940105f8963",
+      "size": 563749,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/mclib-2.3-dev8-1.12.2.jar"
+    },
+    {
+      "path": "mods/metamorph-1.2.7-dev5-1.12.2.jar",
+      "sha256": "68fe16947ff1d29efe8e47fee6afb589ee861d1bf4b9c7a2a7d8ba4c8bd110df",
+      "size": 372962,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/metamorph-1.2.7-dev5-1.12.2.jar"
+    },
+    {
+      "path": "mods/ModularVoiceChat_1.1.1_LAST.jar",
+      "sha256": "e8b64d37fd83c9439c4659d6e2163c90949030f450e5a606f87d4cf756861dca",
+      "size": 2130556,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/ModularVoiceChat_1.1.1_LAST.jar"
+    },
+    {
+      "path": "mods/Phasmophobia_halloween.jar",
+      "sha256": "ad74bf759a7ac305892a8c7b7b5e8c933255f3f393ab13ed84fc6e24fea74e2d",
+      "size": 2304774,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/Phasmophobia_halloween.jar"
+    },
+    {
+      "path": "mods/preview_OptiFine_1.12.2_HD_U_G6_pre1.jar",
+      "sha256": "58bd0865025a99d031220bdc855ede653aff865e49bda2064a31f4b1cf11622c",
+      "size": 2668221,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/preview_OptiFine_1.12.2_HD_U_G6_pre1.jar"
+    },
+    {
+      "path": "mods/SoundFilters-0.12.1_for_1.12.jar",
+      "sha256": "6d9981db6aa738d025c732ff6457184abfa29d29b0035ee61069c56000e4a977",
+      "size": 43194,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/SoundFilters-0.12.1_for_1.12.jar"
+    },
+    {
+      "path": "resourcepacks/NZ's Pack.zip",
+      "sha256": "a974b8f4a416c4b322846e8f6b058272217448cf31fbf1a33a21133845dd2fa9",
+      "size": 6119907,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/resourcepacks/NZ%27s%20Pack.zip"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/1d94da7b-5e77-356f-987f-c7e237096c04.json",
+      "sha256": "4e14a023145a2ccb374cee90c9cbbc8d8456b80978427f0f4e6d8261f416845c",
+      "size": 1168,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/1d94da7b-5e77-356f-987f-c7e237096c04.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/3d521320-a684-3003-a1e8-bb4477cfa4b4.json",
+      "sha256": "abb385a9f40f479773c0e406d80bb1dc8cbf092ae3c9271a7b20ca4fed82f16e",
+      "size": 7292,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/3d521320-a684-3003-a1e8-bb4477cfa4b4.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/96cb1f77-0927-3a29-881d-e77e4d40c58a.json",
+      "sha256": "8ca7cf597aff50378fb249307d36c8603b504358e970e47a11903c7288c840a7",
+      "size": 17414,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/96cb1f77-0927-3a29-881d-e77e4d40c58a.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/982b42e2-c352-3e77-9974-74b9edc04900.json",
+      "sha256": "8dded599efb843df92927da20f2d4961f6eac9844ff2d198e5937a57cb51389b",
+      "size": 274,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/982b42e2-c352-3e77-9974-74b9edc04900.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/a597862a-1d64-5466-8a0b-adfba265f72d.json",
+      "sha256": "febd8b9efc7151e8cd4ca37751e55e981b3fa4651a3e354d25257a147c34254c",
+      "size": 8029,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/a597862a-1d64-5466-8a0b-adfba265f72d.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/b58e6638-c98b-3fe8-b302-13fb46110906.json",
+      "sha256": "1726667d6709f4d665126c3f0805a7275d156d47bf500c17f0fd751f78006b9d",
+      "size": 138,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/b58e6638-c98b-3fe8-b302-13fb46110906.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/bc97e0de-c594-35de-a46f-976f01683bfc.json",
+      "sha256": "7551d794aad78cb098d1a72f480ba9a0bf63de57fc4ecdde66f624bafc6d8f2a",
+      "size": 6545,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/bc97e0de-c594-35de-a46f-976f01683bfc.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/c719fc6e-d6e3-3ea9-a83d-2c64230ef2f0.json",
+      "sha256": "7e60e6e2a1051377ae8e8f383462f01240bf43c1a3a90f0510bdaf9809d627dc",
+      "size": 6014,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/c719fc6e-d6e3-3ea9-a83d-2c64230ef2f0.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/c8a6aa2c-d734-3ffa-af65-ee0a4c85d943.json",
+      "sha256": "180dc81db40108a4051d0a6b91c6b070ea937b40640208423f403b6c1ad4fefc",
+      "size": 16154,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/c8a6aa2c-d734-3ffa-af65-ee0a4c85d943.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/ce3573ec-fa0f-3b72-bd40-04a04cccc682.json",
+      "sha256": "e192b8f30aaa7281488e2e1f8c34c0aee08a1b84ba9ca4943df17a5503bf336d",
+      "size": 3455,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/ce3573ec-fa0f-3b72-bd40-04a04cccc682.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/cf783da2-d64d-3124-9651-5d39b7fa4a19.json",
+      "sha256": "2e9658d0ae2dc29a594c6630ff6e9967fc0522a5c2b88e0050800dcc06e79e4c",
+      "size": 4072,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/cf783da2-d64d-3124-9651-5d39b7fa4a19.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/f5499300-bb69-3a2f-a3f7-cde2bdd7255a.json",
+      "sha256": "4a0a8d9339f1687e4577fdf3c7dc35ef7e8561cb0732c4b158c6ad8867f0f861",
+      "size": 138,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/f5499300-bb69-3a2f-a3f7-cde2bdd7255a.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/advancements/f6237e28-fe3b-384c-a7b2-a4e378029a43.json",
+      "sha256": "46c8093c51817f1373ffbf5f124507083b4b54ce09c8d398ab95063ec8302572",
+      "size": 2912,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/advancements/f6237e28-fe3b-384c-a7b2-a4e378029a43.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/data/capabilities.dat",
+      "sha256": "ece263c2d4292a78b928539ff4d5b1a4d6b7a043babda3fbdb74e1f669274972",
+      "size": 32,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/data/capabilities.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/data/ghost_mapvars.dat",
+      "sha256": "ae0e3dcab6327c3219106166b805b7d1beb43da9ec38a6da7e6324eb223dab0b",
+      "size": 111,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/data/ghost_mapvars.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/data/scoreboard.dat",
+      "sha256": "5296457319f5304ff7e5982fdf7eb69a396664c676ab0e9b889c953a1ed8342f",
+      "size": 560,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/data/scoreboard.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/data/villages.dat",
+      "sha256": "bc50200947ad328f8a1ab08ade02c2da5dcd3a31fb6115a4708ee585aded365d",
+      "size": 56,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/data/villages.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/DIM-1/data/capabilities.dat",
+      "sha256": "ece263c2d4292a78b928539ff4d5b1a4d6b7a043babda3fbdb74e1f669274972",
+      "size": 32,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/DIM-1/data/capabilities.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/DIM-1/data/villages_nether.dat",
+      "sha256": "2437ad71ab04a142474c64d6eb2e1836bd062b922d6f6d7ed69e78fada30609d",
+      "size": 55,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/DIM-1/data/villages_nether.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/DIM-1/forcedchunks.dat",
+      "sha256": "8a1ff1d28cc89befe2b93aec31a800604d46b8e653e6a106d409a240cda20738",
+      "size": 22,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/DIM-1/forcedchunks.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/DIM1/data/capabilities.dat",
+      "sha256": "ece263c2d4292a78b928539ff4d5b1a4d6b7a043babda3fbdb74e1f669274972",
+      "size": 32,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/DIM1/data/capabilities.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/DIM1/data/villages_end.dat",
+      "sha256": "2437ad71ab04a142474c64d6eb2e1836bd062b922d6f6d7ed69e78fada30609d",
+      "size": 55,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/DIM1/data/villages_end.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/DIM1/forcedchunks.dat",
+      "sha256": "8a1ff1d28cc89befe2b93aec31a800604d46b8e653e6a106d409a240cda20738",
+      "size": 22,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/DIM1/forcedchunks.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/forcedchunks.dat",
+      "sha256": "8a1ff1d28cc89befe2b93aec31a800604d46b8e653e6a106d409a240cda20738",
+      "size": 22,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/forcedchunks.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/icon.png",
+      "sha256": "ad005784f6607844c4f3050a35b828ce12d2327d0f34d2b8bf2eebf05ee8d81f",
+      "size": 388,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/icon.png"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/level.dat",
+      "sha256": "a3e0747a1fd89ae782e1e0a9f353ae3fcc004e2dd51c327bceae1f35ff77c677",
+      "size": 19529,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/level.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/1d94da7b-5e77-356f-987f-c7e237096c04.dat",
+      "sha256": "bc3e95dee5af71d4a0ce2002c2b736720dbe2cbb273ebd62e03057c36854f695",
+      "size": 967,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/1d94da7b-5e77-356f-987f-c7e237096c04.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/3d521320-a684-3003-a1e8-bb4477cfa4b4.dat",
+      "sha256": "5b2e52794276f56985297db3b45b5230d913d3abe40cf056da9ad0ed9f8f90ae",
+      "size": 1295,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/3d521320-a684-3003-a1e8-bb4477cfa4b4.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/96cb1f77-0927-3a29-881d-e77e4d40c58a.dat",
+      "sha256": "8519dfe7edc03bd596da894eea44928e84a9302ccd755e73baa25e1c3168f1f1",
+      "size": 1986,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/96cb1f77-0927-3a29-881d-e77e4d40c58a.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/982b42e2-c352-3e77-9974-74b9edc04900.dat",
+      "sha256": "59f019c0ad00ceedb43c16ab6e19e9b320c11388ca582ac5b864099bb841eb41",
+      "size": 896,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/982b42e2-c352-3e77-9974-74b9edc04900.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/a597862a-1d64-5466-8a0b-adfba265f72d.dat",
+      "sha256": "5191e67842eba6fcd891735dd0851a70d2a685daa4ddedf6ac91b92c1e86daac",
+      "size": 1685,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/a597862a-1d64-5466-8a0b-adfba265f72d.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/b58e6638-c98b-3fe8-b302-13fb46110906.dat",
+      "sha256": "93b59760a88a41bf19b8262b2e9305993b5525e514b40d421dbd72a364f44711",
+      "size": 886,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/b58e6638-c98b-3fe8-b302-13fb46110906.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/bc97e0de-c594-35de-a46f-976f01683bfc.dat",
+      "sha256": "224e8af6e501a1bb24208b78cc9c8020b9735f8e29f5b81bb41496a90ae7ec82",
+      "size": 1356,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/bc97e0de-c594-35de-a46f-976f01683bfc.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/c719fc6e-d6e3-3ea9-a83d-2c64230ef2f0.dat",
+      "sha256": "675da5d665bb3b0d42452ea29ffc6f297de5b0e44438a572283232a2667f6284",
+      "size": 1237,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/c719fc6e-d6e3-3ea9-a83d-2c64230ef2f0.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/c8a6aa2c-d734-3ffa-af65-ee0a4c85d943.dat",
+      "sha256": "b1d72a5c5aeb12ccd8536a80e188f0c1d86b3682e4d5128c9c633141b415fd8b",
+      "size": 1725,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/c8a6aa2c-d734-3ffa-af65-ee0a4c85d943.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/ce3573ec-fa0f-3b72-bd40-04a04cccc682.dat",
+      "sha256": "321db9ad62cecacb08fde26ef23572e0467e76dd3f836b89a2bf8e837dd7d2e0",
+      "size": 1094,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/ce3573ec-fa0f-3b72-bd40-04a04cccc682.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/cf783da2-d64d-3124-9651-5d39b7fa4a19.dat",
+      "sha256": "a7a309b9e870ef6c56eb479c143febd3f802e0b38cb8cd500802a36576436aa5",
+      "size": 1344,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/cf783da2-d64d-3124-9651-5d39b7fa4a19.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/f5499300-bb69-3a2f-a3f7-cde2bdd7255a.dat",
+      "sha256": "6702b7407d660410df86d0fa5bb6d0827dee0ac82aaab073fbd765e82a944ca4",
+      "size": 905,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/f5499300-bb69-3a2f-a3f7-cde2bdd7255a.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/playerdata/f6237e28-fe3b-384c-a7b2-a4e378029a43.dat",
+      "sha256": "ff382fed34305038d46ea7d594c23301ea606eb141cab91aab9261d4829bac11",
+      "size": 1097,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/playerdata/f6237e28-fe3b-384c-a7b2-a4e378029a43.dat"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.-1.-1.mca",
+      "sha256": "56112ddab0825158fb374886f7591a00ed6108e123009bc39874d3123ed18722",
+      "size": 12288,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.-1.-1.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.-1.0.mca",
+      "sha256": "f65e87332fc9810f31389fda1e1d905a7df69e24ae3e3f40439e3e1f35b7bcab",
+      "size": 118784,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.-1.0.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.-1.1.mca",
+      "sha256": "da46c4fd75d89005d8b33706c7f72a7a400587663746757fdc127dada5d102a0",
+      "size": 925696,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.-1.1.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.-1.2.mca",
+      "sha256": "704cb4c97312f2a864fc63b6662e8469132cd239dfcd167e52bd87c2a2b1382a",
+      "size": 491520,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.-1.2.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.-2.0.mca",
+      "sha256": "b9b121eeab722d213e18d9caeb59ae5aa12568def8b16bffd66aa2ee614d1d8c",
+      "size": 65536,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.-2.0.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.-2.1.mca",
+      "sha256": "e10ae6f823ce0f0b4d35619df957b75e486dd7b8c9a6238629181e4649ebc669",
+      "size": 172032,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.-2.1.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.-3.0.mca",
+      "sha256": "0edb3c487ae3b0327befeacf6f754cb4ce8b53fea7b6c09ee621085ded47d84e",
+      "size": 712704,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.-3.0.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.-3.1.mca",
+      "sha256": "c379e6852ea60c026f3969717b9d3ed2d0a625c8d20127607f2b7b29276c7903",
+      "size": 868352,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.-3.1.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.-4.0.mca",
+      "sha256": "db299d6dc91fbd5874a9dfc66c80918bebc81250f5ee5193a358e736e35f24f8",
+      "size": 1859584,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.-4.0.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.-4.1.mca",
+      "sha256": "7d1bb924e527a9b118002949096ab6feddb6b3eb20a330e1c3867808a5713718",
+      "size": 1380352,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.-4.1.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.0.-1.mca",
+      "sha256": "d942ed29075632b76f2508c163ecf37a126df9ddd7b74a73085c91648bbaf847",
+      "size": 20480,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.0.-1.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.0.0.mca",
+      "sha256": "e9c15735521b9910b12f252a29e9205d4caf829126177c07756f1300089f5e4d",
+      "size": 282624,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.0.0.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.0.1.mca",
+      "sha256": "95766aeb28c85f44040ead95574069a48d779c34474f010be9eb714836e9cdf6",
+      "size": 151552,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.0.1.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.0.2.mca",
+      "sha256": "8945218f96dea8f6229471da52cb978d6239605041bfcdfd08223a65f6bee539",
+      "size": 143360,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.0.2.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.1.19.mca",
+      "sha256": "25f98af01ceff10d787e268d162b24e9264bc979bc9f607dee6381d720f072d4",
+      "size": 1040384,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.1.19.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.19.1.mca",
+      "sha256": "3bc4019e60dbf551ecb01f84cb9d81b23aa212e4d9c53f9458a955d40708c747",
+      "size": 1040384,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.19.1.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.19.2.mca",
+      "sha256": "e6b3305ed0d4792ce8a8da666bff7adeb44b8d0b1582d2260402a7b104947409",
+      "size": 782336,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.19.2.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/region/r.2.19.mca",
+      "sha256": "2fdb52cea86780b2844ed9f7439558cc8dc45cb0cc3af45e0d9f8a9ae555fba4",
+      "size": 782336,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/region/r.2.19.mca"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/1d94da7b-5e77-356f-987f-c7e237096c04.json",
+      "sha256": "192ad7fd3829781f3be3e1b3c34a126332e3c03d2ecbb0edc94d5b08e9d2cbcf",
+      "size": 457,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/1d94da7b-5e77-356f-987f-c7e237096c04.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/3d521320-a684-3003-a1e8-bb4477cfa4b4.json",
+      "sha256": "e3ec3f004a5110b793ac404925a894fd4383dacc08d4fecf052b8cce1d5ff6b8",
+      "size": 2133,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/3d521320-a684-3003-a1e8-bb4477cfa4b4.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/96cb1f77-0927-3a29-881d-e77e4d40c58a.json",
+      "sha256": "5e641b574f0cbb889f72f09b43c44d8929983e7b19a38460ed0bb6ceb61bc066",
+      "size": 2466,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/96cb1f77-0927-3a29-881d-e77e4d40c58a.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/982b42e2-c352-3e77-9974-74b9edc04900.json",
+      "sha256": "5d79e93e25460201abcffcf5742001aaa4c9a52c5d3e1763f187ea3f474bfe27",
+      "size": 493,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/982b42e2-c352-3e77-9974-74b9edc04900.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/a597862a-1d64-5466-8a0b-adfba265f72d.json",
+      "sha256": "b2ca7da15b7b88ae5b77ba3459bc0e8d0ff6c8aa6f5e061207a3344e042378da",
+      "size": 1471,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/a597862a-1d64-5466-8a0b-adfba265f72d.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/b58e6638-c98b-3fe8-b302-13fb46110906.json",
+      "sha256": "2b32f56b783ede94b0f0d977f00fed6c755cf5968710e436d6aa526b292eea39",
+      "size": 87,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/b58e6638-c98b-3fe8-b302-13fb46110906.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/bc97e0de-c594-35de-a46f-976f01683bfc.json",
+      "sha256": "c3623477db3102d725aa368e6b759e02b172fa301632bb03087cf19184ec8922",
+      "size": 1400,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/bc97e0de-c594-35de-a46f-976f01683bfc.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/c719fc6e-d6e3-3ea9-a83d-2c64230ef2f0.json",
+      "sha256": "5ce1efaeca8a59f2dc672686427dfca8583851d1f905e7995f1f0d0a0771b006",
+      "size": 1606,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/c719fc6e-d6e3-3ea9-a83d-2c64230ef2f0.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/c8a6aa2c-d734-3ffa-af65-ee0a4c85d943.json",
+      "sha256": "94d4df0cdace9c06790f5f62e119fe819fd5d5fe79c2c110954904d71af06279",
+      "size": 2828,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/c8a6aa2c-d734-3ffa-af65-ee0a4c85d943.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/ce3573ec-fa0f-3b72-bd40-04a04cccc682.json",
+      "sha256": "f09beae3843d9e8739c0b5eb9650035604b7a5bc40c85479104d7b33183dd9e5",
+      "size": 943,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/ce3573ec-fa0f-3b72-bd40-04a04cccc682.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/cf783da2-d64d-3124-9651-5d39b7fa4a19.json",
+      "sha256": "4d014e35fa8118474a706f772f6ca009b3b23b4c1cfbc347d18c9472f0f7cd8c",
+      "size": 525,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/cf783da2-d64d-3124-9651-5d39b7fa4a19.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/f5499300-bb69-3a2f-a3f7-cde2bdd7255a.json",
+      "sha256": "5addeb78ef917d9a06dddd4155cac8ca6228ab65606bc2cc1d4eb4ce8d2cd9ad",
+      "size": 296,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/f5499300-bb69-3a2f-a3f7-cde2bdd7255a.json"
+    },
+    {
+      "path": "saves/Phasmophobia_Halloween/stats/f6237e28-fe3b-384c-a7b2-a4e378029a43.json",
+      "sha256": "77ad0d5079a0e9825581b75aa6fbdc72dba8bc0f467e409fc4f8eb8e7f499b5f",
+      "size": 626,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/saves/Phasmophobia_Halloween/stats/f6237e28-fe3b-384c-a7b2-a4e378029a43.json"
+    }
+  ]
+}
