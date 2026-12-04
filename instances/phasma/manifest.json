@@ -1,6 +1,6 @@
 {
   "name": "Phasmaphobia",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft_version": "1.12.2",
   "loader": {
     "type": "forge",
@@ -83,12 +83,6 @@
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/metamorph-1.2.7-dev5-1.12.2.jar"
     },
     {
-      "path": "mods/ModularVoiceChat_1.1.1_LAST.jar",
-      "sha256": "e8b64d37fd83c9439c4659d6e2163c90949030f450e5a606f87d4cf756861dca",
-      "size": 2130556,
-      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/ModularVoiceChat_1.1.1_LAST.jar"
-    },
-    {
       "path": "mods/Phasmophobia_halloween.jar",
       "sha256": "ad74bf759a7ac305892a8c7b7b5e8c933255f3f393ab13ed84fc6e24fea74e2d",
       "size": 2304774,
@@ -105,6 +99,12 @@
       "sha256": "6d9981db6aa738d025c732ff6457184abfa29d29b0035ee61069c56000e4a977",
       "size": 43194,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/SoundFilters-0.12.1_for_1.12.jar"
+    },
+    {
+      "path": "mods/voicechat-forge-1.12.2-2.6.22.jar",
+      "sha256": "91557cd460a8b6f3c57e2536e6c752a9c13fb685fcf208ec1e90aa65d31a714d",
+      "size": 5875010,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/pack/mods/voicechat-forge-1.12.2-2.6.22.jar"
     },
     {
       "path": "resourcepacks/NZ's Pack.zip",
