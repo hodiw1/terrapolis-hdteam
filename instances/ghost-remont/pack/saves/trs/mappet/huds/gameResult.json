@@ -1,0 +1,71 @@
+{
+    "Hide": 0b,
+    "Fov": 70.0f,
+    "Morphs": [
+        {
+            "Expire": 200,
+            "Ortho": 0b,
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.5f,
+                0.5f,
+                0.5f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.0f,
+                1.1f,
+                -0.01f
+            ]
+        },
+        {
+            "Expire": 200,
+            "Ortho": 0b,
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.3f,
+                0.3f,
+                0.3f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                -0.719f,
+                0.95f,
+                -0.01f
+            ]
+        },
+        {
+            "Expire": 200,
+            "Ortho": 0b,
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.3f,
+                0.3f,
+                0.3f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.7185f,
+                0.95f,
+                -0.01f
+            ]
+        },
+        {
+            "Expire": 200,
+            "Ortho": 0b,
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.3f,
+                0.3f,
+                0.3f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                -0.715f,
+                0.79375f,
+                -0.01f
+            ]
+        }
+    ],
+    "Global": 0b
+}

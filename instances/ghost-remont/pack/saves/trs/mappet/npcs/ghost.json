@@ -1,0 +1,420 @@
+{
+    "States": {
+        "female": {
+            "RespawnSaveUUID": 0,
+            "TriggerRespawn": {
+                "Blocks": [
+                ]
+            },
+            "TriggerTick": {
+                "Blocks": [
+                    {
+                        "Script": "ghost.js",
+                        "Function": "female",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "StateName": "",
+            "TriggerInitialize": {
+                "Blocks": [
+                    {
+                        "Script": "ghost.js",
+                        "Function": "femaleInit",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Killable": 0,
+            "CanFallDamage": 0,
+            "States": {
+            },
+            "PathDistance": 128.0f,
+            "Follow": "",
+            "Xp": 0,
+            "Morph": {
+                "Hitbox": {
+                    "Eye": 0.9f,
+                    "Sneak": 1.8f,
+                    "Enabled": 1b,
+                    "Height": 1.8f,
+                    "Width": 0.5f
+                },
+                "Actions": {
+                    "idle": "animation.ghost_idle",
+                    "swipe": {
+                        "Fade": 1,
+                        "Name": "animation.ghost_swipe"
+                    }
+                },
+                "Pose": {
+                    "Pose": {
+                        "right_knee": {
+                            "G": 1.0f
+                        },
+                        "right_arm": {
+                            "G": 1.0f
+                        },
+                        "left_leg": {
+                            "G": 1.0f
+                        },
+                        "torso": {
+                            "G": 1.0f
+                        },
+                        "left_hand": {
+                        },
+                        "right_elbow": {
+                            "G": 1.0f
+                        },
+                        "left_knee": {
+                            "G": 1.0f
+                        },
+                        "left_elbow": {
+                            "G": 1.0f
+                        },
+                        "head": {
+                            "G": 1.0f
+                        },
+                        "left_arm": {
+                            "G": 1.0f
+                        },
+                        "right_leg": {
+                            "G": 1.0f
+                        },
+                        "right_hand": {
+                        },
+                        "model": {
+                        }
+                    }
+                },
+                "Skin": [
+                    {
+                        "Path": "c.s:trs_ghostFemale/skins/trs_monique.png",
+                        "Color": -790626305
+                    },
+                    {
+                        "Path": "c.s:trs_ghostFemale/skins/trs_monique_eyes.png"
+                    }
+                ],
+                "BodyParts": [
+                    {
+                        "R": [
+                            0.0f,
+                            180.0f,
+                            0.0f
+                        ],
+                        "Target": 1b,
+                        "T": [
+                            0.0f,
+                            0.25f,
+                            0.0f
+                        ],
+                        "Limb": "model",
+                        "Morph": {
+                            "Scheme": "trs_electric",
+                            "Name": "snowstorm",
+                            "ForcedSettings": 0b
+                        }
+                    }
+                ],
+                "Settings": {
+                    "Hands": 0b,
+                    "Speed": 0.1f,
+                    "Action": "null",
+                    "ShadowOption": 0,
+                    "Abilities": [
+                        "step_up"
+                    ],
+                    "Updates": 1b,
+                    "HP": 20,
+                    "Attack": "null",
+                    "Hostile": 1b
+                },
+                "Name": "chameleon.trs_ghostFemale",
+                "ForcedSettings": 1b
+            },
+            "FlightMinHeight": 0.0d,
+            "CanBeSteered": 0,
+            "Damage": 0.0f,
+            "FlightMaxHeight": 0.0d,
+            "ShadowSize": 0.0f,
+            "JumpPower": 0.6f,
+            "TriggerInteract": {
+                "Blocks": [
+                ]
+            },
+            "CanSwim": 1,
+            "Flee": 4.0f,
+            "LookAtPlayer": 0,
+            "Respawn": 0,
+            "Immovable": 0,
+            "MaxHealth": 0.0f,
+            "TriggerDamaged": {
+                "Blocks": [
+                ]
+            },
+            "PatrolTriggers": [
+            ],
+            "CanRanged": 0,
+            "Drops": [
+            ],
+            "Fallback": 0.0f,
+            "CanPickUpLoot": 0,
+            "Unique": 0,
+            "Id": "",
+            "AlwaysWander": 0,
+            "SteeringOffsets": [
+            ],
+            "PatrolCirculate": 0,
+            "DamageDelay": 0,
+            "TriggerEntityCollision": {
+                "Blocks": [
+                ]
+            },
+            "CanGetBurned": 0,
+            "Wander": 0,
+            "RespawnOnCoordinates": 0,
+            "LookAround": 0,
+            "RespawnPosY": 0.0d,
+            "RespawnDelay": 0,
+            "RespawnPosX": 0.0d,
+            "SightDistance": 25.0f,
+            "RespawnPosZ": 0.0d,
+            "Invincible": 1,
+            "TriggerDied": {
+                "Blocks": [
+                ]
+            },
+            "Faction": "",
+            "Speed": 3.0f,
+            "SightRadius": 120.0f,
+            "Health": 0.0f,
+            "Post": [
+            ],
+            "RegenDelay": 0,
+            "TriggerTarget": {
+                "Blocks": [
+                ]
+            },
+            "HasNoGravity": 0,
+            "RegenFrequency": 1,
+            "HasPost": 0,
+            "CanFly": 0,
+            "Patrol": [
+            ],
+            "PostRadius": 1.0f
+        },
+        "male": {
+            "RespawnSaveUUID": 1,
+            "TriggerRespawn": {
+                "Blocks": [
+                ]
+            },
+            "TriggerTick": {
+                "Blocks": [
+                    {
+                        "Script": "ghost.js",
+                        "Function": "male",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "StateName": "",
+            "TriggerInitialize": {
+                "Blocks": [
+                    {
+                        "Script": "ghost.js",
+                        "Function": "init",
+                        "Type": "script",
+                        "CustomData": "",
+                        "Frequency": 1,
+                        "Inline": 0b,
+                        "Code": ""
+                    }
+                ]
+            },
+            "Killable": 0,
+            "CanFallDamage": 0,
+            "States": {
+            },
+            "PathDistance": 128.0f,
+            "Follow": "",
+            "Xp": 0,
+            "Morph": {
+                "Hitbox": {
+                    "Eye": 0.9f,
+                    "Sneak": 1.8f,
+                    "Enabled": 1b,
+                    "Height": 1.8f,
+                    "Width": 0.5f
+                },
+                "Actions": {
+                    "idle": "animation.ghost_idle",
+                    "swipe": {
+                        "Fade": 1,
+                        "Name": "animation.ghost_swipe"
+                    }
+                },
+                "Pose": {
+                    "Pose": {
+                        "right_knee": {
+                            "G": 1.0f
+                        },
+                        "right_arm": {
+                            "G": 1.0f
+                        },
+                        "left_leg": {
+                            "G": 1.0f
+                        },
+                        "torso": {
+                            "G": 1.0f
+                        },
+                        "left_hand": {
+                        },
+                        "right_elbow": {
+                            "G": 1.0f
+                        },
+                        "left_knee": {
+                            "G": 1.0f
+                        },
+                        "left_elbow": {
+                            "G": 1.0f
+                        },
+                        "head": {
+                            "G": 1.0f
+                        },
+                        "left_arm": {
+                            "G": 1.0f
+                        },
+                        "right_leg": {
+                            "G": 1.0f
+                        },
+                        "right_hand": {
+                        },
+                        "model": {
+                        }
+                    }
+                },
+                "Skin": "c.s:trs_ghostMale/skins/trs_jimmy.png",
+                "BodyParts": [
+                    {
+                        "R": [
+                            0.0f,
+                            180.0f,
+                            0.0f
+                        ],
+                        "Target": 1b,
+                        "T": [
+                            0.0f,
+                            0.25f,
+                            0.0f
+                        ],
+                        "Limb": "model",
+                        "Morph": {
+                            "Scheme": "trs_ghost",
+                            "Name": "snowstorm",
+                            "ForcedSettings": 0b
+                        }
+                    }
+                ],
+                "Settings": {
+                    "Hands": 0b,
+                    "Speed": 0.1f,
+                    "Action": "null",
+                    "ShadowOption": 0,
+                    "Abilities": [
+                        "step_up"
+                    ],
+                    "Updates": 1b,
+                    "HP": 20,
+                    "Attack": "null",
+                    "Hostile": 1b
+                },
+                "Name": "chameleon.trs_ghostMale",
+                "ForcedSettings": 1b
+            },
+            "FlightMinHeight": 0.0d,
+            "CanBeSteered": 0,
+            "Damage": 0.0f,
+            "FlightMaxHeight": 0.0d,
+            "ShadowSize": 0.0f,
+            "JumpPower": 0.6f,
+            "TriggerInteract": {
+                "Blocks": [
+                ]
+            },
+            "CanSwim": 1,
+            "Flee": 4.0f,
+            "LookAtPlayer": 0,
+            "Respawn": 0,
+            "Immovable": 0,
+            "MaxHealth": 0.0f,
+            "TriggerDamaged": {
+                "Blocks": [
+                ]
+            },
+            "PatrolTriggers": [
+            ],
+            "CanRanged": 0,
+            "Drops": [
+            ],
+            "Fallback": 0.0f,
+            "CanPickUpLoot": 0,
+            "Unique": 0,
+            "Id": "",
+            "AlwaysWander": 0,
+            "SteeringOffsets": [
+            ],
+            "PatrolCirculate": 0,
+            "DamageDelay": 0,
+            "TriggerEntityCollision": {
+                "Blocks": [
+                ]
+            },
+            "CanGetBurned": 0,
+            "Wander": 0,
+            "RespawnOnCoordinates": 0,
+            "LookAround": 0,
+            "RespawnPosY": 0.0d,
+            "RespawnDelay": 20,
+            "RespawnPosX": 0.0d,
+            "SightDistance": 25.0f,
+            "RespawnPosZ": 0.0d,
+            "Invincible": 1,
+            "TriggerDied": {
+                "Blocks": [
+                ]
+            },
+            "Faction": "",
+            "Speed": 3.0f,
+            "SightRadius": 120.0f,
+            "Health": 0.0f,
+            "Post": [
+            ],
+            "RegenDelay": 0,
+            "TriggerTarget": {
+                "Blocks": [
+                ]
+            },
+            "HasNoGravity": 0,
+            "RegenFrequency": 1,
+            "HasPost": 0,
+            "CanFly": 0,
+            "Patrol": [
+            ],
+            "PostRadius": 1.0f
+        }
+    }
+}

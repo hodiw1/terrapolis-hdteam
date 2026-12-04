@@ -1,0 +1,103 @@
+{
+    "Hide": 0b,
+    "Fov": 70.0f,
+    "Morphs": [
+        {
+            "Expire": 23,
+            "Ortho": 0b,
+            "Morph": {
+                "Loop": 1,
+                "List": [
+                    {
+                        "Random": 0.0f,
+                        "SetDuration": 0b,
+                        "Morph": {
+                            "Color": 8076972,
+                            "Animation": {
+                                "Interp": 11,
+                                "Animates": 1b,
+                                "Duration": 0
+                            },
+                            "Texture": "b.a:trs/ui/white_square.png",
+                            "Name": "blockbuster.image",
+                            "ForcedSettings": 0b
+                        },
+                        "Duration": 0.0f,
+                        "EndPoint": 0b
+                    },
+                    {
+                        "Random": 0.0f,
+                        "SetDuration": 0b,
+                        "Morph": {
+                            "Color": -142917972,
+                            "Animation": {
+                                "Interp": 11,
+                                "Animates": 1b,
+                                "Duration": 1
+                            },
+                            "Texture": "b.a:trs/ui/white_square.png",
+                            "Name": "blockbuster.image",
+                            "ForcedSettings": 0b
+                        },
+                        "Duration": 1.0f,
+                        "EndPoint": 0b
+                    },
+                    {
+                        "Random": 0.0f,
+                        "SetDuration": 0b,
+                        "Morph": {
+                            "Color": -16777216,
+                            "Animation": {
+                                "Interp": 11,
+                                "Animates": 1b,
+                                "Duration": 2
+                            },
+                            "Texture": "b.a:trs/ui/white_square.png",
+                            "Name": "blockbuster.image",
+                            "ForcedSettings": 0b
+                        },
+                        "Duration": 2.0f,
+                        "EndPoint": 0b
+                    },
+                    {
+                        "Random": 0.0f,
+                        "SetDuration": 0b,
+                        "Morph": {
+                            "Color": 0,
+                            "Animation": {
+                                "Interp": 21,
+                                "Animates": 1b,
+                                "Duration": 20
+                            },
+                            "Texture": "b.a:trs/ui/white_square.png",
+                            "Name": "blockbuster.image",
+                            "ForcedSettings": 0b
+                        },
+                        "Duration": 20.0f,
+                        "EndPoint": 1b
+                    }
+                ],
+                "Name": "sequencer",
+                "ForcedSettings": 0b,
+                "Offset": [
+                    0.0f,
+                    0.0f,
+                    0.0f
+                ]
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                10.0f,
+                10.0f,
+                10.0f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.0f,
+                1.0f,
+                0.0f
+            ]
+        }
+    ],
+    "Global": 0b
+}

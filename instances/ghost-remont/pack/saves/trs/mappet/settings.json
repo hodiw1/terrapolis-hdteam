@@ -1,0 +1,362 @@
+{
+    "Triggers": {
+        "player_item_toss": {
+            "Blocks": [
+                {
+                    "Script": "items.js",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "entity_death": {
+            "Blocks": [
+            ]
+        },
+        "player_keyboard": {
+            "Blocks": [
+                {
+                    "Script": "keyBinding.js",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_journal": {
+            "Blocks": [
+            ]
+        },
+        "player_eat": {
+            "Blocks": [
+            ]
+        },
+        "player_mouse": {
+            "Blocks": [
+                {
+                    "Script": "player.js",
+                    "Function": "mouseUse",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "living_fall": {
+            "Blocks": [
+                {
+                    "Script": "items.js",
+                    "Function": "landing",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                },
+                {
+                    "Script": "player.js",
+                    "Function": "landing",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_tick": {
+            "Blocks": [
+                {
+                    "Script": "player.js",
+                    "Function": "tick",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                },
+                {
+                    "Script": "rayCasting.js",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_dimension_change": {
+            "Blocks": [
+            ]
+        },
+        "server_tick": {
+            "Blocks": [
+                {
+                    "Script": "serverTick.js",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 20,
+                    "Inline": 0b,
+                    "Code": ""
+                },
+                {
+                    "Script": "serverTick.js",
+                    "Function": "fiveTick",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 5,
+                    "Inline": 0b,
+                    "Code": ""
+                },
+                {
+                    "Script": "serverTick.js",
+                    "Function": "ambientSounds",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 40,
+                    "Inline": 0b,
+                    "Code": ""
+                },
+                {
+                    "Script": "serverTick.js",
+                    "Function": "ambientDustParticle",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 100,
+                    "Inline": 0b,
+                    "Code": ""
+                },
+                {
+                    "Script": "ui_update.js",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 20,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "entity_damaged": {
+            "Blocks": [
+                {
+                    "Script": "player.js",
+                    "Function": "damageCancel",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_lmb": {
+            "Blocks": [
+            ]
+        },
+        "block_click": {
+            "Blocks": [
+            ]
+        },
+        "block_interact": {
+            "Blocks": [
+                {
+                    "Script": "player.js",
+                    "Function": "interact",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 2,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_open_gui": {
+            "Blocks": [
+                {
+                    "Script": "player.js",
+                    "Function": "openContainer",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_logout": {
+            "Blocks": [
+                {
+                    "Script": "player.js",
+                    "Function": "leave",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_rmb": {
+            "Blocks": [
+            ]
+        },
+        "living_jump": {
+            "Blocks": [
+                {
+                    "Script": "player.js",
+                    "Function": "jumpBoostBan",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_chat": {
+            "Blocks": [
+                {
+                    "Script": "player.js",
+                    "Function": "sendInChat",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_death": {
+            "Blocks": [
+            ]
+        },
+        "player_close_gui": {
+            "Blocks": [
+            ]
+        },
+        "player_open_container": {
+            "Blocks": [
+            ]
+        },
+        "player_close_container": {
+            "Blocks": [
+            ]
+        },
+        "state_changed": {
+            "Blocks": [
+            ]
+        },
+        "server_load": {
+            "Blocks": [
+            ]
+        },
+        "player_respawn": {
+            "Blocks": [
+            ]
+        },
+        "block_place": {
+            "Blocks": [
+            ]
+        },
+        "player_drink": {
+            "Blocks": [
+            ]
+        },
+        "living_knockback": {
+            "Blocks": [
+            ]
+        },
+        "entity_attacked": {
+            "Blocks": [
+            ]
+        },
+        "player_walking": {
+            "Blocks": [
+            ]
+        },
+        "living_equipment_change": {
+            "Blocks": [
+                {
+                    "Script": "items.js",
+                    "Function": "equipmentChange",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_login": {
+            "Blocks": [
+                {
+                    "Script": "player.js",
+                    "Function": "join",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_item_interact": {
+            "Blocks": [
+            ]
+        },
+        "projectile_impact": {
+            "Blocks": [
+                {
+                    "Script": "ghost.js",
+                    "Function": "projectileHit",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "block_break": {
+            "Blocks": [
+                {
+                    "Script": "!dev_blockBreak.js",
+                    "Function": "",
+                    "Type": "script",
+                    "CustomData": "",
+                    "Frequency": 1,
+                    "Inline": 0b,
+                    "Code": ""
+                }
+            ]
+        },
+        "player_entity_interact": {
+            "Blocks": [
+            ]
+        },
+        "player_entity_leash": {
+            "Blocks": [
+            ]
+        },
+        "player_item_pickup": {
+            "Blocks": [
+            ]
+        }
+    },
+    "Hotkeys": {
+        "Hotkeys": [
+        ]
+    }
+}

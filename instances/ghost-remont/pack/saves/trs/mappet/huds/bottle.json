@@ -1,0 +1,106 @@
+{
+    "Hide": 0b,
+    "Fov": 70.0f,
+    "Morphs": [
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Label": "Употребление...",
+                "Shadow": 1b,
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.2f,
+                0.2f,
+                0.2f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.0f,
+                0.55f,
+                0.1875f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Animation": {
+                    "Interp": 21,
+                    "Animates": 1b,
+                    "Duration": 2
+                },
+                "Texture": "b.a:trs/ui/ui_bottle.png",
+                "Name": "blockbuster.image",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.4f,
+                0.4f,
+                0.4f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.01f,
+                0.75f,
+                0.0f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Top": 20,
+                "Color": -1878982912,
+                "Bottom": 7,
+                "Shadow": 0b,
+                "Animation": {
+                    "Interp": 21,
+                    "Animates": 1b,
+                    "Duration": 2
+                },
+                "Texture": "b.a:trs/ui/ui_bottleColor.png",
+                "Name": "blockbuster.image",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.4f,
+                0.4f,
+                0.4f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.01f,
+                0.75f,
+                0.01f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Texture": "b.a:trs/ui/ui_bottleBack.png",
+                "Name": "blockbuster.image",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.4f,
+                0.4f,
+                0.4f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.01f,
+                0.75f,
+                0.0f
+            ]
+        }
+    ],
+    "Global": 0b
+}

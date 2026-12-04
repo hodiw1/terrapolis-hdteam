@@ -1,0 +1,98 @@
+{
+    "Hide": 0b,
+    "Fov": 70.0f,
+    "Morphs": [
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Texture": "b.a:trs/ui/skillcheck_background.png",
+                "Name": "blockbuster.image",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.0f,
+                1.0f,
+                0.0f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Pose": {
+                    "P": [
+                        0.0f,
+                        -0.203125f,
+                        0.0f
+                    ]
+                },
+                "OffsetY": 0.5f,
+                "Texture": "b.a:trs/ui/skillcheck_goal.png",
+                "Name": "blockbuster.image",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.0f,
+                1.0f,
+                0.0f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Lighting": 0b,
+                "Pose": {
+                    "P": [
+                        0.0f,
+                        -0.25f,
+                        0.0f
+                    ]
+                },
+                "Animation": {
+                    "Animates": 1b,
+                    "Duration": 0
+                },
+                "Texture": "b.a:trs/ui/skillcheck_cursor.png",
+                "Shaded": 0b,
+                "Name": "blockbuster.image",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.0f,
+                1.0f,
+                0.0f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Label": "Текст задания...",
+                "Shadow": 1b,
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.2f,
+                0.2f,
+                0.2f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.0f,
+                0.68f,
+                0.1875f
+            ]
+        }
+    ],
+    "Global": 0b
+}

@@ -1,0 +1,12 @@
+{
+    "app": 100.0d,
+    "computer": "{\"balance\":0,\"healing\":\"\",\"wait\":\"\",\"overTime\":0,\"app\":\"\",\"taskCount\":0,\"currentBonus\":100}",
+    "globalStats": "{\"totalSessions\":0,\"wins\":0,\"defeats\":0,\"earned\":0,\"spent\":0,\"succReports\":0,\"failReports\":0,\"taskCompeleted\":0,\"fines\":0,\"denaturatConsumed\":0,\"stuns\":0,\"ghostsBanished\":0,\"employeesHealed\":0,\"batteriesRecharged\":0,\"ghostDamageTaken\":0,\"moniqueShocksTaken\":0,\"ghostSabotage\":0,\"fallsIntoHatch\":0,\"hatchesClosed\":0,\"toolsFixed\":0,\"toolsBroken\":0,\"stepladderFalls\":0,\"gratesOpened\":0,\"doorsOpened\":0}",
+    "gameSettings": "{\"difficulty\":\"normal\",\"briefing\":1,\"bonus\":100,\"bonusFine\":20,\"taskGenerateCount\":6,\"language\":\"ru\",\"tickAppDischarge\":0.25,\"batteryChargeCost\":50,\"sabotageCooldown\":1200,\"throwHatchCooldown\":1200,\"shootCooldown\":160,\"limboTime\":800,\"femLifeTime\":1200,\"denaturatChance\":30,\"breafing\":1,\"healCost\":100,\"appDeliverTime\":1200,\"playerDeliverTime\":1200,\"itemBreakChance\":35,\"spawnSabotageCooldown\":600,\"appGhost\":25}",
+    "voiceData": "{\"dspSpeak\":false,\"dsp_time\":0,\"dsp_voice\":\"\",\"male_time\":0,\"male_voice\":\"\",\"female_time\":0,\"female_voice\":\"\"}",
+    "snowstorm": "[]",
+    "gameData": "{\"currentTask\":\"\",\"taskPointsLeft\":0,\"randomSoundTimer\":4,\"time\":[0,0],\"stepladders\":[]}",
+    "!firstTime": "",
+    "customGameSetting": "{\"bonus\":100,\"bonusFine\":20,\"healCost\":100,\"taskGenerateCount\":6,\"tickAppDischarge\":0.25,\"batteryChargeCost\":50,\"appGhost\":25,\"sabotageCooldown\":1200,\"spawnSabotageCooldown\":600,\"throwHatchCooldown\":1200,\"shootCooldown\":160,\"limboTime\":800,\"femLifeTime\":1200,\"appDeliverTime\":1200,\"playerDeliverTime\":1200,\"itemBreakChance\":35,\"denaturatChance\":30}",
+    "tasks": "[{\"id\":\"wrench\"},{\"id\":\"lamp\"},{\"id\":\"vent\"},{\"id\":\"pressure\"},{\"id\":\"valve\"},{\"id\":\"server\"}]"
+}

@@ -1,0 +1,41 @@
+{
+    "Hide": 1b,
+    "Fov": 70.0f,
+    "Morphs": [
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Background": -2046820352,
+                "Label": "Test",
+                "Settings": {
+                    "Hands": 0b,
+                    "Speed": 0.1f,
+                    "Action": "null",
+                    "ShadowOption": 1,
+                    "Abilities": [
+                    ],
+                    "Updates": 1b,
+                    "HP": 20,
+                    "Attack": "null",
+                    "Hostile": 1b
+                },
+                "Name": "label",
+                "ForcedSettings": 1b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.3f,
+                0.3f,
+                0.3f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.0f,
+                0.898438f,
+                -0.015625f
+            ]
+        }
+    ],
+    "Global": 0b
+}

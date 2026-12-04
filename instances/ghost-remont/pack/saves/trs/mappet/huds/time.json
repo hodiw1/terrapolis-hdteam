@@ -1,0 +1,31 @@
+{
+    "Hide": 0b,
+    "Fov": 70.0f,
+    "Morphs": [
+        {
+            "Expire": 0,
+            "Ortho": 1b,
+            "Morph": {
+                "Color": 16711680,
+                "Label": "0 : 0",
+                "Shadow": 1b,
+                "AnchorX": 1.0f,
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 1.0f,
+            "Scale": [
+                100.0f,
+                100.0f,
+                100.0f
+            ],
+            "OrthoX": 1.0f,
+            "Translate": [
+                -5.0f,
+                -12.0f,
+                0.0f
+            ]
+        }
+    ],
+    "Global": 0b
+}

@@ -1,0 +1,11 @@
+{
+    "GlobalLibrary": 0b,
+    "Unique": 1b,
+    "Libraries": [
+        "CommonLibrary.js",
+        "GameAllList.js",
+        "Pluto.js",
+        "Tasks.js",
+        "corpse.js"
+    ]
+}

@@ -1,0 +1,78 @@
+{
+    "Hide": 0b,
+    "Fov": 70.0f,
+    "Morphs": [
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Color": -11513776,
+                "Texture": "b.a:trs/ui/ui_progressBar.png",
+                "Name": "blockbuster.image",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.75f,
+                0.75f,
+                0.75f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.0f,
+                0.8f,
+                0.1875f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Right": 64,
+                "Animation": {
+                    "Interp": 20,
+                    "Animates": 1b,
+                    "Duration": 3
+                },
+                "Texture": "b.a:trs/ui/ui_progressBar.png",
+                "Name": "blockbuster.image",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.75f,
+                0.75f,
+                0.75f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.0f,
+                0.8f,
+                0.1875f
+            ]
+        },
+        {
+            "Expire": 0,
+            "Ortho": 0b,
+            "Morph": {
+                "Label": "Название...",
+                "Shadow": 1b,
+                "Name": "label",
+                "ForcedSettings": 0b
+            },
+            "OrthoY": 0.0f,
+            "Scale": [
+                0.2f,
+                0.2f,
+                0.2f
+            ],
+            "OrthoX": 0.0f,
+            "Translate": [
+                0.0f,
+                0.8575f,
+                0.1875f
+            ]
+        }
+    ],
+    "Global": 0b
+}
