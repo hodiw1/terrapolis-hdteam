@@ -1,53 +1,68 @@
 ﻿{
-  "projects": {
-    "HDTeam": {
-      "instances": [
-        {
-          "id": "fazcraft",
-          "name": "Fazcraft Reborned",
-          "mc": "1.20.1",
-          "loader": "Forge 47.4.28",
-          "description": "Офіційна збірка Fazcraft Reborned. Рекомендовано 4–6 ГБ ОЗУ.",
-          "sizeMb": 436,
-          "manifest_url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/fazcraft/manifest.json"
-        },
-        {
-          "id": "debthunt",
-          "name": "DebtHunt",
-          "version": "1.0.2",
-          "mc": "1.12.2",
-          "loader": "Forge 14.23.5.2860",
-          "java": 8,
-          "ramMb": 4096,
-          "description": "Збірка DebtHunt зі світом WINTER DebtHunt v0.5 (Minecraft 1.12.2, Forge). Рекомендовано 4 ГБ ОЗУ.",
-          "sizeMb": 72,
-          "manifest_url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/debthunt/manifest.json"
-        },
-        {
-          "id": "knock-knock",
-          "name": "Knock Knock",
-          "version": "1.0.0",
-          "mc": "1.12.2",
-          "loader": "Forge 14.23.5.2860",
-          "java": 8,
-          "ramMb": 4096,
-          "description": "Збірка Knock Knock v0.1c зі стартовим світом HW25 (Minecraft 1.12.2, Forge). Рекомендовано 4 ГБ ОЗУ.",
-          "sizeMb": 40,
-          "manifest_url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/knock-knock/manifest.json"
-        },
-        {
-          "id": "phasma",
-          "name": "Phasmaphobia",
-          "version": "1.0.0",
-          "mc": "1.12.2",
-          "loader": "Forge 14.23.5.2860",
-          "java": 8,
-          "ramMb": 4096,
-          "description": "Збірка Phasmaphobia зі світом Phasmophobia_Halloween (Minecraft 1.12.2, Forge). Рекомендовано 4 ГБ ОЗУ.",
-          "sizeMb": 39,
-          "manifest_url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/manifest.json"
-        }
-      ]
-    }
-  }
+    "projects":  {
+                     "HDTeam":  {
+                                    "instances":  [
+                                                      {
+                                                          "id":  "debthunt",
+                                                          "name":  "DebtHunt",
+                                                          "version":  "1.0.4",
+                                                          "mc":  "1.12.2",
+                                                          "loader":  "Forge 14.23.5.2860",
+                                                          "java":  8,
+                                                          "ramMb":  4096,
+                                                          "description":  "Збірка DebtHunt зі світом WINTER DebtHunt v0.5 (Minecraft 1.12.2, Forge). Рекомендовано 4 ГБ ОЗУ.",
+                                                          "sizeMb":  72,
+                                                          "manifest_url":  "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/debthunt/manifest.json"
+                                                      },
+                                                      {
+                                                          "id":  "fazcraft",
+                                                          "name":  "Fazcraft: Reborned",
+                                                          "version":  "1.0.4",
+                                                          "mc":  "1.20.1",
+                                                          "loader":  "Forge 47.4.28",
+                                                          "java":  17,
+                                                          "ramMb":  5120,
+                                                          "description":  "Офіційна збірка Fazcraft Reborned. Рекомендовано 4–6 ГБ ОЗУ.",
+                                                          "sizeMb":  440,
+                                                          "manifest_url":  "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/fazcraft/manifest.json"
+                                                      },
+                                                      {
+                                                          "id":  "ghost-remont",
+                                                          "name":  "GhostREMONT",
+                                                          "version":  "1.0.0",
+                                                          "mc":  "1.12.2",
+                                                          "loader":  "Forge 14.23.5.2860",
+                                                          "java":  8,
+                                                          "ramMb":  4096,
+                                                          "description":  "Збірка GhostREMONT (Minecraft 1.12.2, Forge). Рекомендовано 4 ГБ ОЗУ.",
+                                                          "sizeMb":  51,
+                                                          "manifest_url":  "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/ghost-remont/manifest.json"
+                                                      },
+                                                      {
+                                                          "id":  "knock-knock",
+                                                          "name":  "Knock Knock",
+                                                          "version":  "1.0.3",
+                                                          "mc":  "1.12.2",
+                                                          "loader":  "Forge 14.23.5.2860",
+                                                          "java":  8,
+                                                          "ramMb":  4096,
+                                                          "description":  "Збірка Knock Knock v0.1c зі стартовим світом HW25 (Minecraft 1.12.2, Forge). Рекомендовано 4 ГБ ОЗУ.",
+                                                          "sizeMb":  39,
+                                                          "manifest_url":  "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/knock-knock/manifest.json"
+                                                      },
+                                                      {
+                                                          "id":  "phasma",
+                                                          "name":  "Phasmaphobia",
+                                                          "version":  "1.0.2",
+                                                          "mc":  "1.12.2",
+                                                          "loader":  "Forge 14.23.5.2860",
+                                                          "java":  8,
+                                                          "ramMb":  4096,
+                                                          "description":  "Збірка Phasmaphobia зі світом Phasmophobia_Halloween (Minecraft 1.12.2, Forge). Рекомендовано 4 ГБ ОЗУ.",
+                                                          "sizeMb":  45,
+                                                          "manifest_url":  "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/manifest.json"
+                                                      }
+                                                  ]
+                                }
+                 }
 }
