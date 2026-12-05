@@ -56,14 +56,17 @@
         {
           "id": "phasma",
           "name": "Phasmaphobia",
-          "version": "1.0.2",
+          "version": "1.0.3",
           "mc": "1.12.2",
           "loader": "Forge 14.23.5.2860",
           "java": 8,
           "ramMb": 4096,
           "description": "Збірка Phasmaphobia зі світом Phasmophobia_Halloween (Minecraft 1.12.2, Forge). Рекомендовано 4 ГБ ОЗУ.",
           "sizeMb": 45,
-          "manifest_url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/manifest.json"
+          "manifest_url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/manifest.json",
+          "icon": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/icon.png",
+          "author": "Nazzy",
+          "author_icon": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/phasma/autor.png"
         },
         {
           "id": "terraparty",
