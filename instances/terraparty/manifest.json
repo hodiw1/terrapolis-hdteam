@@ -1,0 +1,109 @@
+{
+  "name": "TerraParty",
+  "version": "1.0.0",
+  "minecraft_version": "1.20.1",
+  "loader": {
+    "type": "fabric",
+    "version": "0.20.1"
+  },
+  "java_major": 17,
+  "recommended_ram_mb": 4096,
+  "files": [
+    {
+      "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "size": 222917,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/CustomSkinLoader_Universal-15.1.jar"
+    },
+    {
+      "path": "mods/e4mc-fabric-6.2.3.jar",
+      "sha256": "27a889a01c44d54cd05a2cec942b0e76f2fd05988060c1107f55bcdcf42818b5",
+      "size": 663705,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/e4mc-fabric-6.2.3.jar"
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.2-mc1.20.1.jar",
+      "sha256": "7ce20134a94e7cc917d4d1384e59cb17c1f5f3e7419911602d9ad20eb46e9517",
+      "size": 1531140,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/entityculling-fabric-1.12.2-mc1.20.1.jar"
+    },
+    {
+      "path": "mods/fabric-api-0.92.13+1.20.1.jar",
+      "sha256": "a3800ddf4f17e659702a3dd3df7cf8422d7362be257bbe56770b530487f682ca",
+      "size": 2137259,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/fabric-api-0.92.13%2B1.20.1.jar"
+    },
+    {
+      "path": "mods/ferritecore-6.0.1-fabric.jar",
+      "sha256": "c7ba1118a05b2da900d1c369fbe1017a3e3ec3cafe5e51398b851279b9becf24",
+      "size": 125197,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/ferritecore-6.0.1-fabric.jar"
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.5.5+1.20.4.jar",
+      "sha256": "5eea426af467564618e017e8f3a62f1c5c4224ab32a0a1726313de130a2d783d",
+      "size": 348818,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/ImmediatelyFast-Fabric-1.5.5%2B1.20.4.jar"
+    },
+    {
+      "path": "mods/iris-1.7.6+mc1.20.1.jar",
+      "sha256": "9eb15e563e0c9ae6eff15b7863f8432dd290cf9f724c7373e9b15b14aa829ed5",
+      "size": 2726899,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/iris-1.7.6%2Bmc1.20.1.jar"
+    },
+    {
+      "path": "mods/lan-properties_fabric-1.0.0+1.20-1.20.2.jar",
+      "sha256": "a6dd12c0fc0967b5da7169fda6776c9f5636ded0d9e293f189d538fd57b34194",
+      "size": 758327,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/lan-properties_fabric-1.0.0%2B1.20-1.20.2.jar"
+    },
+    {
+      "path": "mods/modmenu-7.2.2.jar",
+      "sha256": "a041b0f0305ffa5eb90120aa23768e1cfbb27583904b1751e3783c0f69382f1a",
+      "size": 721366,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/modmenu-7.2.2.jar"
+    },
+    {
+      "path": "mods/partygames-1.0.0.jar",
+      "sha256": "f1db50421641e81cffb247be37885d09551441d25d81e5fdea0645f1f2df6872",
+      "size": 253587,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/partygames-1.0.0.jar"
+    },
+    {
+      "path": "mods/sodium-fabric-0.5.12-beta.2+mc1.20.1.jar",
+      "sha256": "48e11f72ebd44fcc233e9fc199be43a28feb78e80c6ddc723d6e8a0ddbc21c0b",
+      "size": 971376,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/sodium-fabric-0.5.12-beta.2%2Bmc1.20.1.jar"
+    },
+    {
+      "path": "mods/voicechat-fabric-1.20.1-2.6.22.jar",
+      "sha256": "6a595ad90c3ab2cc9dfd25443aa404a7d18e91f84658d67123642de959c7f7a9",
+      "size": 5279173,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/voicechat-fabric-1.20.1-2.6.22.jar"
+    },
+    {
+      "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "sha256": "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c",
+      "size": 1791406,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/shaderpacks/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip"
+    },
+    {
+      "path": "shaderpacks/BSL_v10.1.8.zip",
+      "sha256": "36b0a50ff7918bf10e9422c401d93779f9d0088a26acea975b435243f96930b5",
+      "size": 1134153,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/shaderpacks/BSL_v10.1.8.zip"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+      "sha256": "1e0f191d15966f70f5369217a61230b2d6b13975921503ff6dd1cd9f7d2759c4",
+      "size": 567670,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/shaderpacks/ComplementaryUnbound_r5.10.1.zip"
+    },
+    {
+      "path": "shaderpacks/rethinking-voxels_r0.1-beta9.zip",
+      "sha256": "a8cd9d4338c7d3d1fffecc4525348a31ea3d219ef31382c51d5ddc3b4b0114e1",
+      "size": 8301317,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/shaderpacks/rethinking-voxels_r0.1-beta9.zip"
+    }
+  ]
+}
