@@ -1,6 +1,6 @@
 {
   "name": "TerraParty",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "minecraft_version": "1.20.1",
   "loader": {
     "type": "fabric",
@@ -65,8 +65,8 @@
     },
     {
       "path": "mods/partygames-1.0.0.jar",
-      "sha256": "b265fff04259b667d99028f3438f22d9c2aaeca49dd9471d223e82425da73339",
-      "size": 339742,
+      "sha256": "76e8b871b2f966969e59a7fd44a26d1559d924d60a0a7613708b3ab630015dd2",
+      "size": 368799,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/partygames-1.0.0.jar"
     },
     {
