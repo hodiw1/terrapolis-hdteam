@@ -1,6 +1,6 @@
 {
   "name": "TerraParty",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft_version": "1.20.1",
   "loader": {
     "type": "fabric",
@@ -68,6 +68,12 @@
       "sha256": "80e198bdbcf5161a5f949f383d55a750176dace812e8ba63af131df4bfb6b21d",
       "size": 264521,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/partygames-1.0.0.jar"
+    },
+    {
+      "path": "mods/politpersona-1.0.0.jar",
+      "sha256": "ed3135bee36713a302741bc996f815bcb6de31dd0195ccce72e3cb7227a06dbe",
+      "size": 153705,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/politpersona-1.0.0.jar"
     },
     {
       "path": "mods/sodium-fabric-0.5.12-beta.2+mc1.20.1.jar",
