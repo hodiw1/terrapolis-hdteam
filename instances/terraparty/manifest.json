@@ -1,6 +1,6 @@
 {
   "name": "TerraParty",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft_version": "1.20.1",
   "loader": {
     "type": "fabric",
@@ -94,16 +94,40 @@
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/shaderpacks/BSL_v10.1.8.zip"
     },
     {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
+      "size": 567666,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/shaderpacks/ComplementaryReimagined_r5.10.1.zip"
+    },
+    {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
       "sha256": "1e0f191d15966f70f5369217a61230b2d6b13975921503ff6dd1cd9f7d2759c4",
       "size": 567670,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/shaderpacks/ComplementaryUnbound_r5.10.1.zip"
     },
     {
+      "path": "shaderpacks/photon_v1.4.zip",
+      "sha256": "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd",
+      "size": 3857333,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/shaderpacks/photon_v1.4.zip"
+    },
+    {
       "path": "shaderpacks/rethinking-voxels_r0.1-beta9.zip",
       "sha256": "a8cd9d4338c7d3d1fffecc4525348a31ea3d219ef31382c51d5ddc3b4b0114e1",
       "size": 8301317,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/shaderpacks/rethinking-voxels_r0.1-beta9.zip"
+    },
+    {
+      "path": "shaderpacks/Sildur's Vibrant Shaders v2.02 Extreme.zip",
+      "sha256": "824504bc937f9570277c0a809f5059ae4a5fe70c413cf4459b6ccff4dfed7ebe",
+      "size": 251371,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/shaderpacks/Sildur%27s%20Vibrant%20Shaders%20v2.02%20Extreme.zip"
+    },
+    {
+      "path": "shaderpacks/Solas Shader V3.9.zip",
+      "sha256": "e207c3c7e2ca572457e03b998dbfa383fb1251324ad78ea7b7faee90b533d748",
+      "size": 1243081,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/shaderpacks/Solas%20Shader%20V3.9.zip"
     }
   ]
 }

@@ -71,13 +71,13 @@
         {
           "id": "terraparty",
           "name": "TerraParty",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "mc": "1.20.1",
           "loader": "Fabric 0.20.1",
           "java": 17,
           "ramMb": 4096,
           "description": "Збірка TerraParty (Minecraft 1.20.1, Fabric). Рекомендовано 4 ГБ ОЗУ.",
-          "sizeMb": 16,
+          "sizeMb": 32,
           "manifest_url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/manifest.json"
         }
       ]
