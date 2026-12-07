@@ -1,6 +1,6 @@
 {
   "name": "TerraParty",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "minecraft_version": "1.20.1",
   "loader": {
     "type": "fabric",
@@ -65,14 +65,14 @@
     },
     {
       "path": "mods/partygames-1.0.0.jar",
-      "sha256": "76e8b871b2f966969e59a7fd44a26d1559d924d60a0a7613708b3ab630015dd2",
-      "size": 368799,
+      "sha256": "08a0b49d984685d827c06ad6d85251aef33445817b23fafff8bbb28241cd7ffe",
+      "size": 387628,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/partygames-1.0.0.jar"
     },
     {
       "path": "mods/politpersona-1.0.0.jar",
-      "sha256": "d0b2eec301411eedee5c99bc0b890259b52c85883c018d8efb411fc9f446411e",
-      "size": 188432,
+      "sha256": "2681e0f1f90ce186204f5d9805952f2090b1362b91198abb427f0e2b080ad26f",
+      "size": 355407,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/terraparty/pack/mods/politpersona-1.0.0.jar"
     },
     {
