@@ -71,7 +71,7 @@
         {
           "id": "terraparty",
           "name": "TerraParty",
-          "version": "1.0.7",
+          "version": "1.0.8",
           "mc": "1.20.1",
           "loader": "Fabric 0.20.1",
           "java": 17,
