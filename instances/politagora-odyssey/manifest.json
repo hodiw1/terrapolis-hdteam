@@ -1,6 +1,6 @@
 {
   "name": "PolitAgora: Odyssey",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minecraft_version": "1.21.11",
   "loader": {
     "type": "fabric",
@@ -89,12 +89,6 @@
       "sha256": "4eabf489a07dfda1cb932c755cf9db4e6a6c71b030e2ebc33e4ba359fe96bdb3",
       "size": 1546562,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/entityculling-fabric-1.12.3-mc1.21.11.jar"
-    },
-    {
-      "path": "mods/exposure-fabric-1.21.11-1.9.27.jar",
-      "sha256": "cbe5e9026f1e7fef430d2a65f21bfda46b231aebdd8b97e0b3f6cde3d505348e",
-      "size": 1928029,
-      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/exposure-fabric-1.21.11-1.9.27.jar"
     },
     {
       "path": "mods/fabric-api-0.141.7+1.21.11.jar",
@@ -440,8 +434,8 @@
     },
     {
       "path": "servers.dat",
-      "sha256": "1ac8f4ffbdee30c355d150b1ba4a789eeeef2767c83ed1413022391bfd26fe73",
-      "size": 66,
+      "sha256": "fd402a1d4488a1aec7cd52c984cc05496e4e12766bfba169c4c18e0a0b69be77",
+      "size": 121,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/servers.dat"
     },
     {
