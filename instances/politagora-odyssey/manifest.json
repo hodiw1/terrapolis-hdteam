@@ -1,6 +1,6 @@
 {
   "name": "PolitAgora: Odyssey",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft_version": "1.21.11",
   "loader": {
     "type": "fabric",
@@ -35,6 +35,12 @@
       "sha256": "661395d6f0bef0d3a794e2db74df5600c7387ba6fb946b172315977201a667c7",
       "size": 568474,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/architectury-19.0.1-fabric.jar"
+    },
+    {
+      "path": "mods/balm-fabric-1.21.11-21.11.9.1.jar",
+      "sha256": "e957283fcf3d1a3bc1a832db74fa80b03b770eb61d2875de644e66da84bb0390",
+      "size": 873058,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/balm-fabric-1.21.11-21.11.9.1.jar"
     },
     {
       "path": "mods/bbe-fabric-1.3.4+mc1.21.11.jar",
@@ -85,6 +91,12 @@
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/entityculling-fabric-1.12.3-mc1.21.11.jar"
     },
     {
+      "path": "mods/exposure-fabric-1.21.11-1.9.27.jar",
+      "sha256": "cbe5e9026f1e7fef430d2a65f21bfda46b231aebdd8b97e0b3f6cde3d505348e",
+      "size": 1928029,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/exposure-fabric-1.21.11-1.9.27.jar"
+    },
+    {
       "path": "mods/fabric-api-0.141.7+1.21.11.jar",
       "sha256": "63bcf20cf433fd6eade427be0303827b0b84c2bc48669a40037276c5e339c6be",
       "size": 2426111,
@@ -109,6 +121,12 @@
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/fallingleaves-2.0.9%2B1.21.11.jar"
     },
     {
+      "path": "mods/fantasy-armor-1.3.1-1.21.11-fabric.jar",
+      "sha256": "602560aa5bbcf07a6c4a99740c9643cd196d7e4233d767a3d587ee2ef52c1730",
+      "size": 634495,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/fantasy-armor-1.3.1-1.21.11-fabric.jar"
+    },
+    {
       "path": "mods/FarmersDelight-1.21.11-3.6.16+refabricated.jar",
       "sha256": "0cf49e7251a018acaa0cc4d3b394b3b311a2457910200697001b9aeb404c072d",
       "size": 3342279,
@@ -127,10 +145,22 @@
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/footsteps-trail-1.1.0-1.21.11-fabric.jar"
     },
     {
+      "path": "mods/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar",
+      "sha256": "31a0686904fad1cfdeb1d6b011ac1c2280990d6e76ac2416468147e2246b4db1",
+      "size": 598009,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar"
+    },
+    {
       "path": "mods/gaboulibs-fabric-1.9.jar",
       "sha256": "d5ce9de2885584b96c4b128d134c13b5db6458ceeea04f428db3c2f3c2ce0025",
       "size": 31389,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/gaboulibs-fabric-1.9.jar"
+    },
+    {
+      "path": "mods/geckolib-fabric-1.21.11-5.4.7.jar",
+      "sha256": "2fac1398ccc7053d9eebd915d0f0ea512a32b699bc10a5806abe61f074b3b4bc",
+      "size": 821946,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/geckolib-fabric-1.21.11-5.4.7.jar"
     },
     {
       "path": "mods/GGTU-5.2.5+mc1.21.11.jar",
@@ -175,6 +205,48 @@
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/lithium-fabric-0.21.4%2Bmc1.21.11.jar"
     },
     {
+      "path": "mods/mcw-bridges-3.1.2-mc1.21.11fabric.jar",
+      "sha256": "b55697065ce942aaf2ed7a1aeef36f655ec70aa67339690dab9ca3a879dba33d",
+      "size": 690255,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/mcw-bridges-3.1.2-mc1.21.11fabric.jar"
+    },
+    {
+      "path": "mods/mcw-doors-1.1.5-mc1.21.11fabric.jar",
+      "sha256": "2d68c0bf20b0549420fa84306d2f6fac1503aea378ce9ada13905133cb722dee",
+      "size": 1383975,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/mcw-doors-1.1.5-mc1.21.11fabric.jar"
+    },
+    {
+      "path": "mods/mcw-fences-1.2.1-mc1.21.11fabric.jar",
+      "sha256": "a543e02ffbda18a801912984a1867be6e294bcc9dcf5087c28db9ab1ebe63d27",
+      "size": 648429,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/mcw-fences-1.2.1-mc1.21.11fabric.jar"
+    },
+    {
+      "path": "mods/mcw-furniture-3.4.2-mc1.21.11fabric.jar",
+      "sha256": "e55d7a78b878043af82875cb8738941b0bba1a3c77652dea3d75a434dbba1a0e",
+      "size": 2184868,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/mcw-furniture-3.4.2-mc1.21.11fabric.jar"
+    },
+    {
+      "path": "mods/mcw-roofs-2.3.2-mc1.21.11fabric.jar",
+      "sha256": "4850de31eed4dc8ee2cea19edabe454fc2bcaccad5ed5bbcbb0b9b2c9cc2aed2",
+      "size": 1758326,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/mcw-roofs-2.3.2-mc1.21.11fabric.jar"
+    },
+    {
+      "path": "mods/mcw-stairs-1.0.2-mc1.21.11fabric.jar",
+      "sha256": "81a605663bdf4dcedf815f47a8c14230d78e009e46412afcbfbfc12d5205d1e4",
+      "size": 518387,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/mcw-stairs-1.0.2-mc1.21.11fabric.jar"
+    },
+    {
+      "path": "mods/mcw-windows-2.4.2-mc1.21.11fabric.jar",
+      "sha256": "508e9ac9979fbdc063a3c4468aeb2a2d9cc1cccc300f41ab006f3fb4032fe6c2",
+      "size": 1289522,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/mcw-windows-2.4.2-mc1.21.11fabric.jar"
+    },
+    {
       "path": "mods/mezz_config-1.21.11-fabric-0.7.4.jar",
       "sha256": "d7cc6419f7e180135bf5633a266074ec20a2cf5d3e59adbff9c96f77e75d8824",
       "size": 395155,
@@ -217,6 +289,12 @@
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/placeholder-api-2.8.2%2B1.21.10.jar"
     },
     {
+      "path": "mods/politagora-core-1.0.0.jar",
+      "sha256": "bdb7fe078acbc1baeb77fd43029048094a023d039902c990c75b589021418113",
+      "size": 47731,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/politagora-core-1.0.0.jar"
+    },
+    {
       "path": "mods/PresenceFootsteps-1.12.4+1.21.11.jar",
       "sha256": "c333a4f82696b38ed0fd0558878dce67489c6105b00fafe01cccba73155ae569",
       "size": 5757598,
@@ -239,6 +317,12 @@
       "sha256": "bde932120bd1b8502503f427a1d0bd3d39d8ad131452732925e9a48c3068bdf3",
       "size": 394419,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/SereneSeasons-fabric-1.21.11-21.11.0.4.jar"
+    },
+    {
+      "path": "mods/sit-1.21.11-29.jar",
+      "sha256": "094dec5b61f1c60e6e82b01d68f5e079f05a63a460a32e0438a0955758a23746",
+      "size": 63972,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/sit-1.21.11-29.jar"
     },
     {
       "path": "mods/skinlayers3d-fabric-1.12.0-mc1.21.11.jar",
@@ -301,6 +385,18 @@
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/voxy-0.2.16-beta%2B1.21.11.jar"
     },
     {
+      "path": "mods/weaponmod-fabric-1.21.11-1.26.0.jar",
+      "sha256": "cc16b18f96d6ac413728dfbe78a36cf7fca1ffc786c57688259abe9f18220ba6",
+      "size": 852655,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/weaponmod-fabric-1.21.11-1.26.0.jar"
+    },
+    {
+      "path": "mods/weatherglass-0.6.2-1.21.11-fabric.jar",
+      "sha256": "871ee1806debaf8475024253cfca58da379b2709a2e0e65a750f9878fd09481e",
+      "size": 641914,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/weatherglass-0.6.2-1.21.11-fabric.jar"
+    },
+    {
       "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar",
       "sha256": "49c279bc28c80ca17d6c21c3dd299ec1c115b892272f21b3f034ed782829babd",
       "size": 1126948,
@@ -341,6 +437,12 @@
       "sha256": "26c23daae1ec0c4e71fdc9bee449d3e088137088d21543804228863d0fa7b2c2",
       "size": 208597,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/resourcepacks/Simple%20Grass%20Flowers%20v2.0.0.zip"
+    },
+    {
+      "path": "servers.dat",
+      "sha256": "1ac8f4ffbdee30c355d150b1ba4a789eeeef2767c83ed1413022391bfd26fe73",
+      "size": 66,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/servers.dat"
     },
     {
       "path": "shaderpacks/Sildur's Vibrant Shaders v2.03 Extreme.zip",
