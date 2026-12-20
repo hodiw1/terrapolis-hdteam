@@ -1,6 +1,6 @@
 {
   "name": "PolitAgora: Odyssey",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "minecraft_version": "1.21.11",
   "loader": {
     "type": "fabric",
@@ -288,8 +288,8 @@
     },
     {
       "path": "mods/politagora-core-1.0.0.jar",
-      "sha256": "bdb7fe078acbc1baeb77fd43029048094a023d039902c990c75b589021418113",
-      "size": 47731,
+      "sha256": "346bbcae9e3556bfa5bd6e5e6a6ca20b6f186c2beb08e5421f7f5de2551a0afa",
+      "size": 251666,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/politagora-core-1.0.0.jar"
     },
     {
