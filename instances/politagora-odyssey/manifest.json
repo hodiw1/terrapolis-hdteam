@@ -1,12 +1,16 @@
 {
   "name": "PolitAgora: Odyssey",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft_version": "1.21.11",
   "loader": {
     "type": "fabric",
     "version": "0.20.1"
   },
   "recommended_ram_mb": 6144,
+  "vpn_required": true,
+  "vpn_network_name": "Politagora-odyssey",
+  "vpn_password": "Odyssey-Reborned#3",
+  "vpn_host_ip": "26.127.252.75",
   "images": {
     "icon": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/icon.png",
     "background": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/background.jpg"
