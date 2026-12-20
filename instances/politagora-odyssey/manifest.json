@@ -1,6 +1,6 @@
 {
   "name": "PolitAgora: Odyssey",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minecraft_version": "1.21.11",
   "loader": {
     "type": "fabric",
