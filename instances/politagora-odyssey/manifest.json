@@ -1,6 +1,6 @@
 {
   "name": "PolitAgora: Odyssey",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "minecraft_version": "1.21.11",
   "loader": {
     "type": "fabric",
@@ -69,6 +69,12 @@
       "sha256": "d1509bedd68943aea99b344605688f89b32edcc5263365a811ab195a80655a5a",
       "size": 1264366,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/BrewinAndChewin-Fly-4.5.4-fly%2B1.21.11.jar"
+    },
+    {
+      "path": "mods/carryon-fabric-1.21.11-2.9.2.jar",
+      "sha256": "ac6c68baf2cbffef7de6739423aa615f151c8f1601bacf30921c8bd88f3f932d",
+      "size": 375642,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/carryon-fabric-1.21.11-2.9.2.jar"
     },
     {
       "path": "mods/cloth-config-21.11.169-fabric.jar",
@@ -288,8 +294,8 @@
     },
     {
       "path": "mods/politagora-core-1.0.0.jar",
-      "sha256": "e7ec38850ae67216fea9df4db72fb100f62b8ac667e1f6405ca86507b371fb18",
-      "size": 377931,
+      "sha256": "f206e0f75929ee860f2152b70bc8a92323af605b3c6edd6e7586e610396835a7",
+      "size": 470930,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/politagora-core-1.0.0.jar"
     },
     {
