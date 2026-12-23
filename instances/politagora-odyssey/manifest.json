@@ -1,6 +1,6 @@
 {
   "name": "PolitAgora: Odyssey",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "minecraft_version": "1.21.11",
   "loader": {
     "type": "fabric",
@@ -149,6 +149,12 @@
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/footsteps-trail-1.1.0-1.21.11-fabric.jar"
     },
     {
+      "path": "mods/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric (2).jar",
+      "sha256": "31a0686904fad1cfdeb1d6b011ac1c2280990d6e76ac2416468147e2246b4db1",
+      "size": 598009,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric%20%282%29.jar"
+    },
+    {
       "path": "mods/ForgeConfigAPIPort-v21.11.1-mc1.21.11-Fabric.jar",
       "sha256": "31a0686904fad1cfdeb1d6b011ac1c2280990d6e76ac2416468147e2246b4db1",
       "size": 598009,
@@ -294,8 +300,8 @@
     },
     {
       "path": "mods/politagora-core-1.0.0.jar",
-      "sha256": "5e535b99a8c788031347ba5ac032c4158864a740c656df882e6e035b7f8b97c1",
-      "size": 775494,
+      "sha256": "a6b6ba9372098cfddd40a900edc10a162da2406a8cbc740872cd4781d599d8d1",
+      "size": 880812,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/politagora-core-1.0.0.jar"
     },
     {
@@ -375,6 +381,12 @@
       "sha256": "b8b64bf3eef32083c70719b248e93e934a966e5c32c6820da19fea3a4a227b2d",
       "size": 732426,
       "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/ToughAsNails-fabric-1.21.11-21.11.0.4.jar"
+    },
+    {
+      "path": "mods/travelersbackpack-fabric-1.21.11-10.11.12.jar",
+      "sha256": "490e12fc9392c27d531fce475c7f81de88fbfec788ecc1751bb121081f02bba5",
+      "size": 1620375,
+      "url": "https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/pack/mods/travelersbackpack-fabric-1.21.11-10.11.12.jar"
     },
     {
       "path": "mods/voicechat-fabric-1.21.11-2.6.22.jar",
