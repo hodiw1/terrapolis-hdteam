@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PolitAgora: політичний сервер Minecraft</title>
+<meta name="description" content="PolitAgora від HDTeam: держави, кордони, торгівля й дипломатія в Minecraft. Лаунчер Terrapolis, інструкція входу та історія всіх сезонів.">
+<meta name="theme-color" content="#120e1a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="PolitAgora">
+<meta property="og:description" content="Політичний сервер Minecraft: держави, кордони, торгівля й дипломатія. Зараз триває четвертий сезон, Odyssey.">
+<meta property="og:image" content="https://raw.githubusercontent.com/hodiw1/terrapolis-hdteam/main/instances/politagora-odyssey/background.jpg">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#join">Перейти до вмісту</a>
+
+<!-- Терези: той самий малюнок, що в assets/logo.svg -->
+<svg hidden>
+  <symbol id="scales" viewBox="0 0 32 32"><path d="M16 5v21M10 27h12M12.5 24h7M5 9h22M5 9 1.5 18M5 9l3.5 9M27 9l-3.5 9M27 9l3.5 9M1 18h8a4 4 0 0 1-8 0zM23 18h8a4 4 0 0 1-8 0zM14.5 3.5h3v3h-3z"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></symbol>
+</svg>
+
+<header class="head">
+  <div class="wrap head-in">
+    <a class="logo" href="#top" aria-label="PolitAgora, на початок сторінки">
+      <svg aria-hidden="true"><use href="#scales"/></svg>
+      <span>PolitAgora</span>
+    </a>
+    <nav class="nav" aria-label="Розділи сторінки">
+      <a href="#join">Як зайти</a>
+      <a href="#modpack">Збірка</a>
+      <a href="#seasons">Сезони</a>
+      <a href="#code">Код</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <h1 data-text="hero.title">PolitAgora</h1>
+        <p class="lead" data-text="hero.lead"></p>
+        <div class="cta">
+          <a class="btn btn-main" data-href="launcher.download" href="https://github.com/hodiw1/terrapolis/releases/latest" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#download"/></svg>
+            <span>Завантажити Terrapolis</span>
+          </a>
+          <a class="btn" data-href="launcher.page" href="https://hodiw1.github.io/terrapolis/" target="_blank" rel="noopener">Про лаунчер</a>
+        </div>
+        <p class="note"><span data-text="launcher.note"></span><span id="version"></span></p>
+      </div>
+      <dl class="now" id="now"></dl>
+    </div>
+    <img class="harbor" src="assets/harbor.jpg" width="1920" height="823" alt="Нічна гавань із містом, мостом і вітрильником під великим місяцем">
+  </section>
+
+  <noscript><p class="wrap noscript">Тексти сайту завантажує JavaScript. Без нього працюють посилання на лаунчер вище та <a href="https://github.com/hodiw1/terrapolis-hdteam">репозиторій збірок на GitHub</a>.</p></noscript>
+
+  <section class="wrap sect" id="join" aria-labelledby="joinTitle">
+    <header class="sect-head">
+      <h2 id="joinTitle">Як зайти на сервер</h2>
+      <p class="sect-lead" data-text="join.lead"></p>
+    </header>
+    <div class="ways" id="ways"></div>
+  </section>
+
+  <section class="wrap sect" id="modpack" aria-labelledby="packTitle">
+    <header class="sect-head">
+      <h2 id="packTitle">Збірка одним архівом</h2>
+      <p class="sect-lead" data-text="modpack.lead"></p>
+    </header>
+    <div class="pack">
+      <ul class="folders" id="folders"></ul>
+      <div class="pack-end">
+        <div class="pack-sum">
+          <p>В архіві буде <b id="packTotal"></b> та README.txt з інструкцією</p>
+          <button type="button" class="btn btn-main" id="packGo" disabled>
+            <svg aria-hidden="true"><use href="#download"/></svg>
+            <span>Завантажити збірку (.zip)</span>
+          </button>
+        </div>
+        <div class="pack-work" id="packWork" hidden>
+          <progress id="packBar" max="1" value="0" aria-label="Прогрес завантаження збірки"></progress>
+          <p id="packStep"></p>
+          <button type="button" class="btn" id="packStop">Скасувати</button>
+        </div>
+        <p class="pack-status" id="packStatus" role="status"></p>
+        <p class="pack-source" id="packSource"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap sect" id="seasons" aria-labelledby="seasonsTitle">
+    <header class="sect-head">
+      <h2 id="seasonsTitle">Історія сезонів</h2>
+    </header>
+    <ol class="line" id="line"></ol>
+  </section>
+
+  <section class="wrap sect" id="code" aria-labelledby="codeTitle">
+    <header class="sect-head">
+      <h2 id="codeTitle">Відкритий код</h2>
+      <p class="sect-lead" data-text="code.lead"></p>
+    </header>
+    <div class="repos" id="repos"></div>
+  </section>
+
+</main>
+
+<footer class="wrap foot">
+  <p data-text="footer"></p>
+  <p><a href="#top">Вгору ↑</a></p>
+  <p class="legal" lang="en">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+</footer>
+
+<script src="data/projects.js"></script>
+<script src="data/modpack-manifest.js"></script>
+<script src="js/app.js"></script>
+<script src="js/modpack.js"></script>
+</body>
+</html>
